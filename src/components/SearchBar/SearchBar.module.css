@@ -1,0 +1,37 @@
+.header {
+  background-color: #111827;
+  padding: 16px 24px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.4);
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+
+.form {
+  max-width: 720px;
+  margin: 0 auto;
+  display: flex;
+  gap: 12px;
+}
+
+.input {
+  flex: 1;
+  padding: 10px 14px;
+  border-radius: 999px;
+  border: none;
+  outline: none;
+}
+
+.button {
+  padding: 10px 20px;
+  border-radius: 999px;
+  border: none;
+  background-color: #10b981;
+  color: #111827;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.button:hover {
+  background-color: #059669;
+}
